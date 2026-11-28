@@ -1,9 +1,16 @@
 [
   {
-    "name": "MacBook Proled XDR 14",
-    "location": "Allen Cupboard",
-    "description": "Latest Pro MacBook with OLED screen",
-    "owner": "tanallen@tp.edu.sg",
-    "id": "1794827432624251"
+    "id": "kb-chromium",
+    "name": "Keyboard-chromium",
+    "location": "Room 101",
+    "description": "Wireless keyboard",
+    "owner": "admin@example.com"
+  },
+  {
+    "id": "mn-chromium",
+    "name": "Monitor-chromium",
+    "location": "Room 101",
+    "description": "HP Monitor",
+    "owner": "admin@example.com"
   }
 ]
